@@ -1,1 +1,2 @@
 Linea 1: "Versión 1 del documento"
+Linea 2: "Versión 2 del documento"
